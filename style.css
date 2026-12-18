@@ -1,0 +1,302 @@
+
+/* ===== BASIC STYLING ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8faf7;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+
+.header {
+    background-color: #e8f3e7;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: #39764a;
+    font-size: 30px;
+}
+
+.header-info {
+    text-align: right;
+    color: #526b57;
+    font-size: 14px;
+}
+
+/* ===== NAVIGATION BAR ===== */
+
+nav {
+    background-color: #ffffff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    border-bottom: 1px solid #e2e8e0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3c5943;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #dceedd;
+    color: #28623a;
+}
+
+/* ===== MAIN CONTENT ===== */
+
+.main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* ===== WELCOME SECTION ===== */
+
+.welcome {
+    background-color: #fff0dc;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    color: #8a5725;
+    margin-bottom: 8px;
+    font-size: 25px;
+}
+
+.welcome p {
+    color: #765d43;
+}
+
+/* ===== COMMON SECTION ===== */
+
+.section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.section h2 {
+    color: #39764a;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: #777777;
+    margin-bottom: 20px;
+}
+
+/* ===== DASHBOARD CARDS ===== */
+
+.stock-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stock-card {
+    background-color: #e8f3e7;
+    padding: 22px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.stock-card h3 {
+    color: #39764a;
+    font-size: 16px;
+}
+
+.stock-card p {
+    color: #2f613d;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* ===== TABLE STYLING ===== */
+
+.table-box {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.table th {
+    background-color: #dceedd;
+    color: #315e3a;
+    padding: 14px;
+    text-align: left;
+}
+
+.table td {
+    padding: 13px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.table tr:hover {
+    background-color: #fff8ef;
+}
+
+/* ===== STOCK STATUS ===== */
+
+.available {
+    color: #278044;
+    font-weight: bold;
+}
+
+.low {
+    color: #d18a24;
+    font-weight: bold;
+}
+
+/* ===== FORMS ===== */
+
+.grocery-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #39764a;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #559765;
+}
+
+/* ===== BUTTONS ===== */
+
+.main-button {
+    background-color: #39764a;
+    color: #ffffff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.main-button:hover {
+    background-color: #285d38;
+}
+
+.table button {
+    background-color: #e8f3e7;
+    color: #39764a;
+    border: none;
+    padding: 7px 12px;
+    margin: 3px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.table button:hover {
+    background-color: #cfe5d0;
+}
+
+/* ===== FOOTER ===== */
+
+.footer {
+    background-color: #e8f3e7;
+    color: #39764a;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .header-info {
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .stock-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grocery-form {
+        grid-template-columns: 1fr;
+    }
+
+    .main {
+        width: 95%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .stock-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome {
+        padding: 20px;
+    }
+
+    .section {
+        padding: 15px;
+    }
+}

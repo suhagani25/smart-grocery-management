@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshCart | Grocery Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            <h1>FreshCart</h1>
+            <p>Smart Kitchen Grocery Management</p>
+        </div>
+
+        <div class="header-info">
+            <h3>Kitchen Inventory System</h3>
+            <p>Manage your daily grocery stock</p>
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="active">Dashboard</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="consumption.html">Consumption</a>
+        <a href="alerts.html">Stock Alerts</a>
+        <a href="nutrition.html">Nutrition AI</a>
+    </nav>
+
+
+    <main class="main">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <h2>Welcome to FreshCart!</h2>
+
+            <p>
+                Keep your kitchen organised by checking all available
+                grocery items and their remaining quantities.
+            </p>
+
+        </section>
+
+
+        <!-- Grocery Dashboard -->
+        <section class="section">
+
+            <h2>Grocery Dashboard</h2>
+
+            <p class="section-description">
+                Overview of all available grocery items in the kitchen.
+            </p>
+
+
+            <!-- Grocery Summary -->
+            <div class="stock-cards">
+
+                <div class="stock-card">
+                    <h3>Total Grocery Items</h3>
+                    <h2>8</h2>
+                </div>
+
+                <div class="stock-card">
+                    <h3>Available Items</h3>
+                    <h2>5</h2>
+                </div>
+
+                <div class="stock-card">
+                    <h3>Low Stock Items</h3>
+                    <h2>2</h2>
+                </div>
+
+                <div class="stock-card">
+                    <h3>Out of Stock</h3>
+                    <h2>1</h2>
+                </div>
+
+            </div>
+
+
+            <!-- Grocery Inventory Table -->
+            <div class="table-box">
+
+                <table class="table">
+
+                    <thead>
+                        <tr>
+                            <th>Sr. No.</th>
+                            <th>Grocery Name</th>
+                            <th>Category</th>
+                            <th>Remaining Quantity</th>
+                            <th>Unit</th>
+                            <th>Stock Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>01</td>
+                            <td>Rice</td>
+                            <td>Grains</td>
+                            <td>50</td>
+                            <td>Kg</td>
+                            <td class="available">Available</td>
+                        </tr>
+
+                        <tr>
+                            <td>02</td>
+                            <td>Tomatoes</td>
+                            <td>Vegetables</td>
+                            <td>4.5</td>
+                            <td>Kg</td>
+                            <td class="available">Available</td>
+                        </tr>
+
+                        <tr>
+                            <td>03</td>
+                            <td>Potatoes</td>
+                            <td>Vegetables</td>
+                            <td>5</td>
+                            <td>Kg</td>
+                            <td class="low">Low Stock</td>
+                        </tr>
+
+                        <tr>
+                            <td>04</td>
+                            <td>Milk</td>
+                            <td>Dairy</td>
+                            <td>8</td>
+                            <td>Litre</td>
+                            <td class="available">Available</td>
+                        </tr>
+
+                        <tr>
+                            <td>05</td>
+                            <td>Onion</td>
+                            <td>Vegetables</td>
+                            <td>2</td>
+                            <td>Kg</td>
+                            <td class="available">Available</td>
+                        </tr>
+
+                        <tr>
+                            <td>06</td>
+                            <td>Cooking Oil</td>
+                            <td>Kirana</td>
+                            <td>0</td>
+                            <td>Litre</td>
+                            <td class="out">Out of Stock</td>
+                        </tr>
+
+                        <tr>
+                            <td>07</td>
+                            <td>Wheat Flour</td>
+                            <td>Grains</td>
+                            <td>15</td>
+                            <td>Kg</td>
+                            <td class="available">Available</td>
+                        </tr>
+
+                        <tr>
+                            <td>08</td>
+                            <td>Sugar</td>
+                            <td>Kirana</td>
+                            <td>3</td>
+                            <td>Kg</td>
+                            <td class="low">Low Stock</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            &copy; 2026 FreshCart Kitchen Management System.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+
+</html>

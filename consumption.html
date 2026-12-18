@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart - Daily Consumption</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <h1>FreshCart</h1>
+        </div>
+        <div class="header-info">
+            <p>Smart Kitchen Grocery Management</p>
+            <p>Kitchen Inventory System</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="consumption.html" class="active">Consumption</a>
+        <a href="alerts.html">Stock Alerts</a>
+        <a href="nutrition.html">Nutrition AI</a>
+    </nav>
+
+    <main class="main">
+
+        <section class="welcome">
+            <h2>Daily Grocery Consumption</h2>
+            <p>Track daily grocery usage and maintain kitchen consumption records.</p>
+        </section>
+
+        <section class="section">
+            <h2>Record Daily Consumption</h2>
+            <p class="section-description">
+                Enter the details of groceries used in the kitchen.
+            </p>
+
+            <form class="grocery-form">
+
+
+                <div class="form-group">
+                    <label for="quantity-used">Quantity Used</label>
+                    <input type="number" id="quantity-used"
+                        placeholder="Enter quantity">
+                </div>
+
+                <div class="form-group">
+                    <label for="unit">Unit</label>
+                    <select id="unit">
+                        <option value="">Select Unit</option>
+                        <option>Kg</option>
+                        <option>Gram</option>
+                        <option>Litre</option>
+                        <option>Packet</option>
+                        <option>Piece</option>
+                    </select>
+                </div>
+
+        
+<form class="grocery-form">
+
+    <div class="form-group">
+        <label for="grocery-name">Enter Grocery Item</label>
+        <input
+            type="text"
+            id="grocery-name"
+            placeholder="e.g. Rice, Dal, Milk, Onion..."
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="quantity-used">Quantity Used</label>
+        <input
+            type="number"
+            id="quantity-used"
+            placeholder="Enter quantity used"
+            min="0"
+            step="any"
+        >
+    </div>
+
+    <div class="form-group">
+        <label for="unit">Unit</label>
+        <select id="unit">
+            <option value="">Select Unit</option>
+            <option value="kg">Kg</option>
+            <option value="gram">Gram</option>
+            <option value="litre">Litre</option>
+            <option value="ml">Millilitre</option>
+            <option value="packet">Packet</option>
+            <option value="piece">Piece</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="consumption-date">Consumption Date</label>
+        <input type="date" id="consumption-date">
+    </div>
+
+    <div class="form-group">
+        <label for="meal-type">Meal Type</label>
+        <select id="meal-type">
+            <option value="">Select Meal</option>
+            <option>Breakfast</option>
+            <option>Lunch</option>
+            <option>Snacks</option>
+            <option>Dinner</option>
+        </select>
+    </div>
+
+    <button type="button" class="main-button">
+        Record Consumption
+    </button>
+
+</form>
+
+
+        <section class="section">
+            <h2>Consumption History</h2>
+            <p class="section-description">
+                Previous records of daily grocery consumption.
+            </p>
+
+            <div class="table-box">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Sr. No.</th>
+                            <th>Grocery Name</th>
+                            <th>Quantity Used</th>
+                            <th>Unit</th>
+                            <th>Date</th>
+                            <th>Meal Type</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Rice</td>
+                            <td>2</td>
+                            <td>Kg</td>
+                            <td>17-12-2026</td>
+                            <td>Lunch</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Tomatoes</td>
+                            <td>500</td>
+                            <td>Gram</td>
+                            <td>17-12-2026</td>
+                            <td>Dinner</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Milk</td>
+                            <td>2</td>
+                            <td>Litre</td>
+                            <td>18-12-2026</td>
+                            <td>Breakfast</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 FreshCart | Kitchen Grocery Management System</p>
+    </footer>
+
+</body>
+</html>
