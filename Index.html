@@ -1,204 +1,797 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>FreshCart | Grocery Dashboard</title>
-
+    <title>FreshCart | Smart Kitchen Management</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header class="header">
+<div class="app-layout">
 
-        <div class="logo">
-            <h1>FreshCart</h1>
-            <p>Smart Kitchen Grocery Management</p>
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">🛒</div>
+            <div>
+                <h2>FreshCart</h2>
+                <span>SMART KITCHEN</span>
+            </div>
         </div>
 
-        <div class="header-info">
-            <h3>Kitchen Inventory System</h3>
-            <p>Manage your daily grocery stock</p>
+        <div class="menu-heading">MAIN MENU</div>
+
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="#inventory" class="nav-link">
+                <span>📦</span> Inventory
+            </a>
+
+            <a href="#consumption" class="nav-link">
+                <span>🍽️</span> Consumption
+            </a>
+
+            <a href="#history" class="nav-link">
+                <span>📋</span> History
+            </a>
+
+            <a href="#alerts" class="nav-link">
+                <span>🔔</span> Stock Alerts
+                <span class="notification-count">3</span>
+            </a>
+
+            <a href="#nutrition" class="nav-link">
+                <span>🤖</span> Nutrition AI
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-tip">
+                <div class="tip-icon">🌱</div>
+                <h4>Reduce Food Waste</h4>
+                <p>Track your groceries and make smarter kitchen decisions.</p>
+            </div>
+
+            <div class="profile">
+                <div class="profile-avatar">FC</div>
+                <div>
+                    <h4>Kitchen Co-ordinator</h4>
+                    <span>Administrator</span>
+                </div>
+            </div>
         </div>
 
-    </header>
+    </aside>
 
 
-    <!-- Navigation -->
-    <nav>
-        <a href="index.html" class="active">Dashboard</a>
-        <a href="inventory.html">Inventory</a>
-        <a href="consumption.html">Consumption</a>
-        <a href="alerts.html">Stock Alerts</a>
-        <a href="nutrition.html">Nutrition AI</a>
-    </nav>
+    <!-- RIGHT MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP HEADER -->
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">Workspace / Overview</p>
+                <h2>Kitchen Dashboard</h2>
+            </div>
+
+            <div class="topbar-right">
+                <div class="today-date">📅 19 December 2026</div>
+                <div class="user-avatar">FC</div>
+            </div>
+        </header>
 
 
-    <main class="main">
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="content-section">
 
-        <!-- Welcome Section -->
-        <section class="welcome">
+            <div class="welcome-banner">
+                <div>
+                    <span class="welcome-label">SMART KITCHEN MANAGEMENT</span>
+                    <h1>Smart Kitchen </h1>
+                    <p>
+                        Manage your groceries, monitor daily consumption,
+                        and keep your kitchen organised.
+                    </p>
 
-            <h2>Welcome to FreshCart!</h2>
+                    <a href="#inventory" class="primary-link">
+                        Manage Inventory →
+                    </a>
+                </div>
+                <img id="Grocery" src="Grocery image.png" alt="Grocery image"> 
 
-            <p>
-                Keep your kitchen organised by checking all available
-                grocery items and their remaining quantities.
-            </p>
-
-        </section>
-
-
-        <!-- Grocery Dashboard -->
-        <section class="section">
-
-            <h2>Grocery Dashboard</h2>
-
-            <p class="section-description">
-                Overview of all available grocery items in the kitchen.
-            </p>
+    
+            </div>
 
 
-            <!-- Grocery Summary -->
-            <div class="stock-cards">
+            <!-- SUMMARY CARDS -->
+            <div class="section-heading">
+                <div>
+                    <h3>Inventory Overview</h3>
+                    <p>Quick summary of your kitchen stock</p>
+                </div>
+                <span class="live-label">● Sample Data</span>
+            </div>
 
-                <div class="stock-card">
-                    <h3>Total Grocery Items</h3>
-                    <h2>8</h2>
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon green-icon">📦</div>
+                        <span class="stat-label">Total Items</span>
+                    </div>
+                    <h2>08</h2>
+                    <p>Groceries in inventory</p>
                 </div>
 
-                <div class="stock-card">
-                    <h3>Available Items</h3>
-                    <h2>5</h2>
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon blue-icon">✓</div>
+                        <span class="stat-label">Available Stock</span>
+                    </div>
+                    <h2>05</h2>
+                    <p>Items in sufficient quantity</p>
                 </div>
 
-                <div class="stock-card">
-                    <h3>Low Stock Items</h3>
-                    <h2>2</h2>
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon orange-icon">⚠</div>
+                        <span class="stat-label">Low Stock</span>
+                    </div>
+                    <h2>02</h2>
+                    <p>Items need replenishment</p>
                 </div>
 
-                <div class="stock-card">
-                    <h3>Out of Stock</h3>
-                    <h2>1</h2>
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon red-icon">!</div>
+                        <span class="stat-label">Out of Stock</span>
+                    </div>
+                    <h2>01</h2>
+                    <p>Items currently unavailable</p>
                 </div>
 
             </div>
 
 
-            <!-- Grocery Inventory Table -->
-            <div class="table-box">
+            <!-- STOCK TABLE -->
+            <div class="panel">
 
-                <table class="table">
+                <div class="panel-header">
+                    <div>
+                        <h3>Current Grocery Stock</h3>
+                        <p>Overview of available grocery quantities</p>
+                    </div>
 
-                    <thead>
-                        <tr>
-                            <th>Sr. No.</th>
-                            <th>Grocery Name</th>
-                            <th>Category</th>
-                            <th>Remaining Quantity</th>
-                            <th>Unit</th>
-                            <th>Stock Status</th>
-                        </tr>
-                    </thead>
+                    <a href="#inventory" class="text-link">View Inventory →</a>
+                </div>
 
-                    <tbody>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>GROCERY ITEM</th>
+                                <th>CATEGORY</th>
+                                <th>QUANTITY</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
 
-                        <tr>
-                            <td>01</td>
-                            <td>Rice</td>
-                            <td>Grains</td>
-                            <td>50</td>
-                            <td>Kg</td>
-                            <td class="available">Available</td>
-                        </tr>
+                        <tbody>
+                            <tr>
+                                <td><span class="item-icon">🍚</span> Rice</td>
+                                <td>Grains</td>
+                                <td>50 Kg</td>
+                                <td><span class="status available">Available</span></td>
+                            </tr>
 
-                        <tr>
-                            <td>02</td>
-                            <td>Tomatoes</td>
-                            <td>Vegetables</td>
-                            <td>4.5</td>
-                            <td>Kg</td>
-                            <td class="available">Available</td>
-                        </tr>
+                            <tr>
+                                <td><span class="item-icon">🍅</span> Tomatoes</td>
+                                <td>Vegetables</td>
+                                <td>4.5 Kg</td>
+                                <td><span class="status available">Available</span></td>
+                            </tr>
 
-                        <tr>
-                            <td>03</td>
-                            <td>Potatoes</td>
-                            <td>Vegetables</td>
-                            <td>5</td>
-                            <td>Kg</td>
-                            <td class="low">Low Stock</td>
-                        </tr>
+                            <tr>
+                                <td><span class="item-icon">🥔</span> Potatoes</td>
+                                <td>Vegetables</td>
+                                <td>5 Kg</td>
+                                <td><span class="status low">Low Stock</span></td>
+                            </tr>
 
-                        <tr>
-                            <td>04</td>
-                            <td>Milk</td>
-                            <td>Dairy</td>
-                            <td>8</td>
-                            <td>Litre</td>
-                            <td class="available">Available</td>
-                        </tr>
+                            <tr>
+                                <td><span class="item-icon">🥛</span> Milk</td>
+                                <td>Dairy</td>
+                                <td>8 Litre</td>
+                                <td><span class="status available">Available</span></td>
+                            </tr>
 
-                        <tr>
-                            <td>05</td>
-                            <td>Onion</td>
-                            <td>Vegetables</td>
-                            <td>2</td>
-                            <td>Kg</td>
-                            <td class="available">Available</td>
-                        </tr>
+                            <tr>
+                                <td><span class="item-icon">🧅</span> Onion</td>
+                                <td>Vegetables</td>
+                                <td>2 Kg</td>
+                                <td><span class="status available">Available</span></td>
+                            </tr>
 
-                        <tr>
-                            <td>06</td>
-                            <td>Cooking Oil</td>
-                            <td>Kirana</td>
-                            <td>0</td>
-                            <td>Litre</td>
-                            <td class="out">Out of Stock</td>
-                        </tr>
+                            <tr>
+                                <td><span class="item-icon">🫗</span> Cooking Oil</td>
+                                <td>Kirana</td>
+                                <td>0 Litre</td>
+                                <td><span class="status out">Out of Stock</span></td>
+                            </tr>
 
-                        <tr>
-                            <td>07</td>
-                            <td>Wheat Flour</td>
-                            <td>Grains</td>
-                            <td>15</td>
-                            <td>Kg</td>
-                            <td class="available">Available</td>
-                        </tr>
+                            <tr>
+                                <td><span class="item-icon">🌾</span> Wheat Flour</td>
+                                <td>Grains</td>
+                                <td>15 Kg</td>
+                                <td><span class="status available">Available</span></td>
+                            </tr>
 
-                        <tr>
-                            <td>08</td>
-                            <td>Sugar</td>
-                            <td>Kirana</td>
-                            <td>3</td>
-                            <td>Kg</td>
-                            <td class="low">Low Stock</td>
-                        </tr>
-
-                    </tbody>
-
-                </table>
+                            <tr>
+                                <td><span class="item-icon">🍬</span> Sugar</td>
+                                <td>Kirana</td>
+                                <td>3 Kg</td>
+                                <td><span class="status low">Low Stock</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
 
             </div>
 
         </section>
+
+
+        <!-- INVENTORY MANAGEMENT -->
+        <section id="inventory" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h3>📦 Grocery Inventory Management</h3>
+                    <p>Add, update and manage your kitchen grocery items.</p>
+                </div>
+            </div>
+
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Add New Grocery</h3>
+                        <p>Enter grocery purchase details below</p>
+                    </div>
+                    <span class="form-tag">NEW ITEM</span>
+                </div>
+
+                <form class="form-grid">
+
+                    <div class="form-group">
+                        <label>Grocery Name</label>
+                        <input type="text" placeholder="e.g. Rice, Milk, Tomato" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Category</label>
+                        <select required>
+                            <option value="">Select category</option>
+                            <option>Grains</option>
+                            <option>Vegetables</option>
+                            <option>Fruits</option>
+                            <option>Dairy</option>
+                            <option>Kirana</option>
+                            <option>Others</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quantity</label>
+                        <input type="number" min="0" step="0.01" placeholder="Enter quantity" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Unit</label>
+                        <select required>
+                            <option value="">Select unit</option>
+                            <option>Kg</option>
+                            <option>Gram</option>
+                            <option>Litre</option>
+                            <option>ml</option>
+                            <option>Packet</option>
+                            <option>Piece</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Purchase Date</label>
+                        <input type="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Minimum Stock Level</label>
+                        <input type="number" min="0" step="0.01" placeholder="e.g. 5">
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="primary-btn">＋ Add Grocery</button>
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Manage Inventory</h3>
+                        <p>Review and update your grocery stock</p>
+                    </div>
+                    <span class="count-tag">3 sample records</span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>GROCERY NAME</th>
+                                <th>QUANTITY</th>
+                                <th>UNIT</th>
+                                <th>PURCHASE DATE</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>01</td>
+                                <td>🍚 Rice</td>
+                                <td>50</td>
+                                <td>Kg</td>
+                                <td>15 Dec 2026</td>
+                                <td>
+                                    <button type="button" class="edit-btn">Edit</button>
+                                    <button type="button" class="delete-btn">Delete</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>02</td>
+                                <td>🍅 Tomatoes</td>
+                                <td>4.5</td>
+                                <td>Kg</td>
+                                <td>16 Dec 2026</td>
+                                <td>
+                                    <button type="button" class="edit-btn">Edit</button>
+                                    <button type="button" class="delete-btn">Delete</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>03</td>
+                                <td>🥛 Milk</td>
+                                <td>8</td>
+                                <td>Litre</td>
+                                <td>18 Dec 2026</td>
+                                <td>
+                                    <button type="button" class="edit-btn">Edit</button>
+                                    <button type="button" class="delete-btn">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DAILY CONSUMPTION -->
+        <section id="consumption" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h3>🍽️ Daily Consumption Tracker</h3>
+                    <p>Record grocery usage and track daily kitchen consumption.</p>
+                </div>
+            </div>
+
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Record Daily Consumption</h3>
+                        <p>Enter the grocery quantity used during a meal.</p>
+                    </div>
+                </div>
+
+                <form class="form-grid">
+
+                    <div class="form-group">
+                        <label>Select Grocery</label>
+                        <select required>
+                            <option value="">Choose grocery</option>
+                            <option>Rice</option>
+                            <option>Tomatoes</option>
+                            <option>Potatoes</option>
+                            <option>Milk</option>
+                            <option>Onion</option>
+                            <option>Cooking Oil</option>
+                            <option>Wheat Flour</option>
+                            <option>Sugar</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quantity Used</label>
+                        <input type="number" min="0" step="0.01" placeholder="Enter quantity" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Unit</label>
+                        <select required>
+                            <option>Kg</option>
+                            <option>Gram</option>
+                            <option>Litre</option>
+                            <option>ml</option>
+                            <option>Packet</option>
+                            <option>Piece</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Consumption Date</label>
+                        <input type="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Meal Type</label>
+                        <select required>
+                            <option>Breakfast</option>
+                            <option>Lunch</option>
+                            <option>Snacks</option>
+                            <option>Dinner</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="primary-btn">✓ Record Consumption</button>
+                    </div>
+
+                </form>
+
+                <div class="logic-note">
+                    <strong>Stock deduction rule:</strong>
+                    After a valid consumption entry is saved, the used quantity
+                    should be deducted from inventory automatically. The system
+                    should prevent negative stock and duplicate daily deductions.
+                </div>
+
+            </div>
+
+
+            <!-- CONSUMPTION HISTORY -->
+            <div class="panel" id="history">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>📋 Consumption History</h3>
+                        <p>Previous grocery consumption records</p>
+                    </div>
+                    <span class="count-tag">3 sample records</span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>GROCERY</th>
+                                <th>QUANTITY USED</th>
+                                <th>DATE</th>
+                                <th>MEAL TYPE</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>🍚 Rice</td>
+                                <td>2 Kg</td>
+                                <td>17 Dec 2026</td>
+                                <td>Lunch</td>
+                                <td><span class="status recorded">Recorded</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>🍅 Tomatoes</td>
+                                <td>500 Gram</td>
+                                <td>17 Dec 2026</td>
+                                <td>Dinner</td>
+                                <td><span class="status recorded">Recorded</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>🥛 Milk</td>
+                                <td>2 Litre</td>
+                                <td>18 Dec 2026</td>
+                                <td>Breakfast</td>
+                                <td><span class="status recorded">Recorded</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STOCK ALERTS -->
+        <section id="alerts" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h3>🔔 Stock Alerts & Notifications</h3>
+                    <p>Identify groceries that need immediate attention.</p>
+                </div>
+                <span class="alert-tag">3 Alerts</span>
+            </div>
+
+
+            <div class="alert-summary">
+
+                <div class="alert-card warning-alert">
+                    <div class="alert-icon">⚠️</div>
+                    <div>
+                        <h3>02</h3>
+                        <p>Low Stock Items</p>
+                    </div>
+                </div>
+
+                <div class="alert-card danger-alert">
+                    <div class="alert-icon">🚫</div>
+                    <div>
+                        <h3>01</h3>
+                        <p>Out of Stock Items</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Low Stock Items</h3>
+                        <p>Items below their minimum stock level</p>
+                    </div>
+                    <span class="status low">Needs Attention</span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>GROCERY</th>
+                                <th>AVAILABLE STOCK</th>
+                                <th>MINIMUM STOCK</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>🥔 Potatoes</td>
+                                <td>5 Kg</td>
+                                <td>8 Kg</td>
+                                <td><span class="status low">Low Stock</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>🍬 Sugar</td>
+                                <td>3 Kg</td>
+                                <td>5 Kg</td>
+                                <td><span class="status low">Low Stock</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Out of Stock Items</h3>
+                        <p>Items with zero available quantity</p>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>GROCERY</th>
+                                <th>AVAILABLE STOCK</th>
+                                <th>STATUS</th>
+                                <th>RECOMMENDED ACTION</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>🫗 Cooking Oil</td>
+                                <td>0 Litre</td>
+                                <td><span class="status out">Out of Stock</span></td>
+                                <td>Restock Required</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+            <div class="notice">
+                <span>💡</span>
+                <div>
+                    <strong>Smart Reminder</strong>
+                    <p>Check low-stock groceries before your next shopping trip to avoid running out of essential items.</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- NUTRITION AI -->
+        <section id="nutrition" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h3>🤖 Gemini AI Nutrition Assistant</h3>
+                    <p>Understand the nutritional value of your groceries.</p>
+                </div>
+                <span class="ai-tag">AI POWERED</span>
+            </div>
+
+
+            <div class="ai-banner">
+                <div class="ai-symbol">✦</div>
+                <div>
+                    <h2>Your Smart Nutrition Assistant</h2>
+                    <p>
+                        Ask about calories, protein, carbohydrates, fibre,
+                        vitamins, health benefits and grocery storage.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Ask a Nutrition Question</h3>
+                        <p>Enter a grocery item to explore its nutrition profile.</p>
+                    </div>
+                </div>
+
+                <form class="form-grid">
+
+                    <div class="form-group">
+                        <label>Grocery Name</label>
+                        <input type="text" placeholder="e.g. Apple, Rice, Milk">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quantity</label>
+                        <input type="number" min="0" step="0.01" placeholder="Enter quantity">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Unit</label>
+                        <select>
+                            <option>Kg</option>
+                            <option>Gram</option>
+                            <option>Litre</option>
+                            <option>ml</option>
+                            <option>Piece</option>
+                            <option>Packet</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="primary-btn"> Get Nutrition Information</button>
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <div class="nutrition-grid">
+
+                <div class="nutrition-card">
+                    <div class="nutrition-icon">🔥</div>
+                    <h4>Calories</h4>
+                    <p>Energy provided by the grocery item.</p>
+                </div>
+
+                <div class="nutrition-card">
+                    <div class="nutrition-icon">💪</div>
+                    <h4>Protein</h4>
+                    <p>Information about protein content.</p>
+                </div>
+
+                <div class="nutrition-card">
+                    <div class="nutrition-icon">🌾</div>
+                    <h4>Carbohydrates</h4>
+                    <p>Information about carbohydrate content.</p>
+                </div>
+
+                <div class="nutrition-card">
+                    <div class="nutrition-icon">🥦</div>
+                    <h4>Fibre</h4>
+                    <p>Information about dietary fibre.</p>
+                </div>
+
+                <div class="nutrition-card">
+                    <div class="nutrition-icon">🌿</div>
+                    <h4>Vitamins & Minerals</h4>
+                    <p>Important vitamins and minerals present.</p>
+                </div>
+
+                <div class="nutrition-card">
+                    <div class="nutrition-icon">❤️</div>
+                    <h4>Health Benefits</h4>
+                    <p>Potential health benefits of the food.</p>
+                </div>
+
+                <div class="nutrition-card">
+                    <div class="nutrition-icon">❄️</div>
+                    <h4>Storage Suggestions</h4>
+                    <p>How to store groceries and maintain freshness.</p>
+                </div>
+
+            </div>
+
+            <div class="ai-result">
+                <div class="result-heading">
+                    <span>✦</span>
+                    <h3>AI Nutrition Results</h3>
+                </div>
+                <p class="result-placeholder">
+                    Your Gemini AI nutrition information will appear here
+                    after you connect the AI service.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div>
+                <strong>🛒 FreshCart</strong>
+                <p>Smart Kitchen Grocery Management System</p>
+            </div>
+            <p>© 2026 FreshCart. All rights reserved.</p>
+        </footer>
 
     </main>
 
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>
-            &copy; 2026 FreshCart Kitchen Management System.
-            All Rights Reserved.
-        </p>
-    </footer>
+</div>
 
 </body>
-
 </html>
